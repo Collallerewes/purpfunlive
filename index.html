@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" data-build="pumpdeck-2026">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pump for Fun</title>
+  <meta name="description" content="Dev is live — watch the stream and trade on Pump for Fun.">
+  <link rel="canonical" href="/">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pump for Fun">
+  <meta property="og:title" content="Dev is live">
+  <meta property="og:description" content="Dev is live — watch the stream and trade on Pump for Fun.">
+  <meta property="og:url" content="/">
+  <meta property="og:image" content="/og.png?v=20260922i">
+  <meta property="og:image:secure_url" content="/og.png?v=20260922i">
+  <meta property="og:image:width" content="2400">
+  <meta property="og:image:height" content="1260">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Dev is live">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dev is live">
+  <meta name="twitter:description" content="Dev is live — watch the stream and trade on Pump for Fun.">
+  <meta name="twitter:image" content="/og.png?v=20260922i">
+  <meta name="twitter:image:src" content="/og.png?v=20260922i">
+  <meta name="twitter:image:alt" content="Dev is live">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/shell.css">
+</head>
+<body class="pf-body">
+
+  <section
+    id="pfDeckGate"
+    class="deck-gate is-shown"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="onboardTitle"
+    aria-hidden="false"
+  >
+    <button type="button" class="deck-gate__backdrop" data-gate-dismiss aria-label="Dismiss"></button>
+    <article class="deck-gate__panel">
+      <h2 id="onboardTitle" class="deck-gate__title">How it works</h2>
+      <p class="deck-gate__lede">
+        Pump for Fun lets <em>anyone</em> create a coin. Every coin starts as a
+        <strong>fair launch</strong>, so everyone can buy and sell from the first moment.
+      </p>
+      <ol class="deck-gate__steps">
+        <li><b>Step 1:</b> pick a coin that you like</li>
+        <li><b>Step 2:</b> buy the coin on the bonding curve</li>
+        <li><b>Step 3:</b> sell at any time to lock in profits or losses</li>
+      </ol>
+      <p class="deck-gate__legal">
+        By clicking this button, you agree to the terms and conditions and confirm that you are over 18 years old.
+      </p>
+      <button type="button" class="deck-gate__cta" id="pfGateAck">I&apos;m ready</button>
+      <p class="deck-gate__fineprint">
+        <a href="#">Privacy policy</a> · <a href="#">Terms of service</a> · <a href="#">Fees</a>
+      </p>
+    </article>
+  </section>
+
+  <header class="pf-mobile-bar">
+    <button type="button" class="btn btn-menu" id="pfNavOpen" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand m-brand" href="#">
+      <img class="brand-mark" src="/img/logo.png" alt="">
+      <span class="brand-name">Pump for Fun</span>
+    </a>
+    <a class="interact-button btn btn-ghost btn-sm" href="#">Log in</a>
+  </header>
+
+  <div class="pf-scrim pf-nav-scrim" id="pfNavScrim" hidden></div>
+
+  <div class="pf-layout">
+    <aside class="pf-layout__nav" id="pfNavRail" aria-label="Site navigation">
+      <a class="brand" href="#">
+        <img class="brand-mark" src="/img/logo.png" alt="">
+        <span class="brand-name">Pump for Fun</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-item is-on" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-8.5z"/></svg>Home</a>
+        <a class="nav-item" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 10l4.5-2.5v9L15 14M5 7h10v10H5z"/><circle cx="8.5" cy="9.5" r="0.8" fill="currentColor"/></svg>Livestreams</a>
+        <a class="nav-item" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 9h8M8 12h5M8 15h3"/></svg>Terminal</a>
+        <a class="nav-item" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 6h14v9H8l-3 3V6z"/></svg>Chat</a>
+        <a class="nav-item" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.2 2.4c-.8.3-1.2.8-1.2 1.6M12 17h.01"/></svg>Support</a>
+        <a class="nav-item" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="6" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="18" r="1.2" fill="currentColor"/></svg>More</a>
+      </nav>
+      <a class="interact-button create-coin" href="#">Create coin</a>
+      <footer class="pf-rail-promo app-promo">
+        <button type="button" class="btn btn-dismiss promo-x" aria-label="Dismiss">×</button>
+        <p>Current trending</p>
+        <div class="promo-art" data-pf-bg="ad" data-fallback="BONK"></div>
+        <div class="promo-meta"><b data-pf-text="adName">Bonk</b><span data-pf-text="adSym">$BONK</span></div>
+        <a class="promo-btn" href="#">View coin</a>
+      </footer>
+    </aside>
+
+    <div class="pf-layout__main stage">
+      <div class="banner">
+        <span class="banner-flag" aria-hidden="true">⚑</span>
+        <p>Pump for Fun is better on mobile: faster trades, chat, and more.</p>
+        <a class="banner-dl" href="#">Download now ↓</a>
+        <button type="button" class="btn btn-dismiss banner-x" aria-label="Dismiss banner">×</button>
+      </div>
+      <div class="top-row">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-3.2-3.2"/></svg>
+          <input type="search" placeholder="Search..." autocomplete="off">
+        </label>
+        <div class="top-actions">
+          <a class="interact-button btn btn-mint btn-sm" href="#">Create coin</a>
+          <a class="interact-button btn btn-ghost btn-sm" href="#">Log in</a>
+        </div>
+      </div>
+      <div class="workspace">
+        <main class="main">
+          <section class="token-card" aria-labelledby="token-title">
+            <div class="token-head">
+              <img class="token-av" data-pf-src="image" alt="" referrerpolicy="no-referrer">
+              <div class="token-id">
+                <h1 id="pfCoinTitle" data-pf-text="name">TOKEN</h1>
+                <p><span data-pf-text="symbol">TOKEN</span> <span class="muted" data-pf-text="created">—</span></p>
+              </div>
+              <div class="token-head-actions">
+                <a class="btn btn-mint btn-sm btn-share" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.4"/><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="19" r="2.4"/><path d="M8.2 10.8 15.8 6.4M8.2 13.2l7.6 4.4"/></svg>Share</a>
+                <a class="icon-btn" href="#" aria-label="More">···</a>
+              </div>
+            </div>
+            <div class="stream">
+              <div class="stream-stage">
+                <video class="stream-vid" id="pfStreamVideo" playsinline autoplay loop preload="auto" poster="/img/stream/dev.jpg">
+                  <source src="/video/stream-video.mp4" type="video/mp4">
+                </video>
+                <div class="stream-fx" aria-hidden="true"></div>
+                <div class="stream-live"><i></i> LIVE <b data-pf-text="watchers">0</b></div>
+                <a class="interact-button stream-lock-btn btn" href="#">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#16a34a"/><path d="M10 8.2v7.6L16.4 12 10 8.2z" fill="#fff"/></svg>
+                  Join Live
+                </a>
+              </div>
+            </div>
+          </section>
+          <section class="market" aria-label="Market">
+            <div class="mc-row">
+              <div>
+                <span class="k">Market cap</span>
+                <strong class="mc" data-pf-text="mc">$0</strong>
+                <span class="chg" data-pf-text="change">+0.00%</span>
+                <span class="muted tiny" data-pf-text="mcSub"></span>
+              </div>
+              <div class="curve">
+                <div class="curve-track"><i id="pfCurveBar"></i></div>
+                <span class="curve-end" data-pf-text="curveEnd">$0</span>
+              </div>
+            </div>
+            <div class="chart-tools">
+              <div class="tf" id="pfTfBar">
+                <button type="button" class="btn btn-tf" data-tf="1m">1m</button>
+                <button type="button" class="btn btn-tf is-on" data-tf="5m">5m</button>
+                <button type="button" class="btn btn-tf" data-tf="15m">15m</button>
+                <button type="button" class="btn btn-tf" data-tf="1h">1h</button>
+                <button type="button" class="btn btn-tf" data-tf="4h">4h</button>
+                <button type="button" class="btn btn-tf" data-tf="1d">1D</button>
+              </div>
+              <div class="chart-opts">
+                <button type="button" class="btn btn-opt is-on">Trade Display</button>
+                <button type="button" class="btn btn-opt">Hide All Bubbles</button>
+                <span class="seg">
+                  <button type="button" class="btn btn-quote is-on" data-quote="usd">USD</button>
+                  <button type="button" class="btn btn-quote" data-quote="sol">SOL</button>
+                </span>
+              </div>
+            </div>
+            <div class="chart-wrap">
+              <div class="draw-tools" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+              <canvas id="pfChart" role="img" aria-label="Price chart"></canvas>
+              <div class="chart-caption"><span data-pf-text="chartCaption">—</span></div>
+            </div>
+            <div class="stat-chips">
+              <div><em>TX</em><b data-pf-text="txUsd">$0.00</b></div>
+              <div><em>Price</em><b data-pf-text="price">$0.00</b></div>
+              <div class="pos"><em>Buy</em><b data-pf-text="buyPct">+0.00%</b></div>
+              <div class="neg"><em>Sell</em><b data-pf-text="sellPct">0.00%</b></div>
+              <div class="neg"><em>5m</em><b data-pf-text="chg5m">0.00%</b></div>
+            </div>
+          </section>
+          <section class="clips" aria-label="Stream clips">
+            <div class="clip-tabs">
+              <button type="button" class="btn btn-clip-tab is-on">Previous streams</button>
+              <button type="button" class="btn btn-clip-tab">Clips</button>
+            </div>
+            <div class="clip-grid" id="pfClipGrid"></div>
+          </section>
+        </main>
+        <aside class="rail">
+          <section class="chat-card">
+            <header>
+              <h2>Live Chat <small><i></i> <span data-pf-text="online">0</span></small></h2>
+              <button type="button" class="interact-button btn icon-btn" aria-label="Collapse">▾</button>
+            </header>
+            <div class="interact-button chat-body">
+              <div id="pfChatLog" class="chat-feed is-clear" aria-live="polite"></div>
+              <div class="chat-lock is-wait interact-button"><p>Login to view chat</p></div>
+            </div>
+            <a class="interact-button chat-send" href="#">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+              Log in to send messages
+            </a>
+          </section>
+          <section class="pf-trade-dock trade-card">
+            <div class="side-tabs">
+              <button type="button" class="interact-button btn btn-side is-on" data-side="buy">Buy</button>
+              <button type="button" class="interact-button btn btn-side" data-side="sell">Sell</button>
+            </div>
+            <div class="trade-meta">
+              <span>Switch to <b data-pf-text="symbol">TOKEN</b></span>
+              <button type="button" class="btn btn-link linkish">Set max slippage</button>
+            </div>
+            <label class="amount">
+              <input id="pfTradeQty" type="text" value="0.00" inputmode="decimal">
+              <span class="amt-unit">SOL</span>
+            </label>
+            <div class="presets" id="pfAmtChips">
+              <button type="button" class="btn btn-preset" data-amt="0">Reset</button>
+              <button type="button" class="btn btn-preset" data-amt="0.1">0.1 SOL</button>
+              <button type="button" class="btn btn-preset" data-amt="0.5">0.5 SOL</button>
+              <button type="button" class="btn btn-preset" data-amt="1">1 SOL</button>
+              <button type="button" class="btn btn-preset" data-amt="max">Max</button>
+            </div>
+            <p class="quote">≈ <b data-pf-text="quoteOut">0</b> <span data-pf-text="symbol">TOKEN</span> <em data-pf-text="quoteUsd"></em></p>
+            <a class="interact-button btn btn-mint btn-block" href="#" onclick="openModal()">Log in to buy</a>
+          </section>
+          <section class="info-card">
+            <div class="info-price">
+              <span class="k">Price</span>
+              <strong data-pf-text="price">$0.00</strong>
+              <em class="chg" data-pf-text="change">+0.00%</em>
+            </div>
+            <dl class="info-grid">
+              <div><dt>Market cap</dt><dd data-pf-text="mc">$0</dd></div>
+              <div><dt>Liquidity</dt><dd data-pf-text="liq">$0</dd></div>
+              <div><dt>Volume 24h</dt><dd data-pf-text="vol">$0</dd></div>
+              <div><dt>TX 24h</dt><dd data-pf-text="txns">0</dd></div>
+            </dl>
+            <button type="button" class="btn btn-ca" id="pfCopyMint" data-ca="">
+              <span>CA</span>
+              <code data-pf-text="shortCa">—</code>
+              <small id="pfCopyMintHint">Copy</small>
+            </button>
+          </section>
+          <section class="banner-card"><div class="token-banner" data-pf-bg="banner"></div></section>
+          <p class="legal">Pump for Fun<br>
+            <a href="#">Privacy policy</a> · <a href="#">Terms of service</a> · <a href="#">Fees</a> · <a href="#">Disclaimer</a>
+          </p>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+    <script src="/js/pumpdeck/mint-context.js"></script>
+  <script src="/js/pumpdeck/href-stamp.js"></script>
+  <script src="/js/pumpdeck/gate-dialog.js"></script>
+  <script src="/js/pumpdeck/market-panel.js"></script>
+  <script src="/js/pumpdeck/rail-chat.js"></script>
+  <script src="/js/pumpdeck/ui-sounds.js"></script>
+  <script src="/js/pumpdeck/live-video.js"></script>
+  <script src="/js/pumpdeck/shell-controls.js"></script>
+  <script src="/loader.js"></script>
+
+</body>
+</html>

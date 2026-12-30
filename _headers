@@ -1,0 +1,17 @@
+/og.png
+  Cache-Control: public, max-age=60, must-revalidate
+  Content-Type: image/png
+
+/video/*
+  Cache-Control: public, max-age=86400
+  Accept-Ranges: bytes
+
+/js/*
+  Cache-Control: public, max-age=60
+
+/css/*
+  Cache-Control: public, max-age=60
+
+/api/og
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=120

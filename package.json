@@ -1,0 +1,10 @@
+{
+  "name": "pump-for-fun",
+  "private": true,
+  "scripts": {
+    "bundle:index": "node scripts/bundle-index-for-functions.mjs",
+    "start": "python server.py",
+    "pages:dev": "wrangler pages dev . --compatibility-flags=nodejs_compat",
+    "pages:deploy": "wrangler pages deploy ."
+  }
+}

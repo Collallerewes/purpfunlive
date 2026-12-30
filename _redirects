@@ -1,0 +1,10 @@
+# Cloudflare Pages — 200 = invoke Functions (not a browser redirect)
+# Do NOT rewrite / or /index.html to /api/page — that breaks ASSETS.fetch(index.html)
+# and serves an empty OG-only stub instead of the real landing.
+/api/og        /api/og                200
+/coin/*        /api/page?ca=:splat    200
+/js/*          /js/:splat             200
+/css/*         /css/:splat            200
+/img/*         /img/:splat            200
+/audio/*       /audio/:splat          200
+/video/*       /video/:splat          200

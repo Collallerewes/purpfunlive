@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/",
+    "/index.html",
+    "/loader.js",
+    "/frame.html",
+    "/img/*",
+    "/css/*",
+    "/js/*",
+    "/audio/*",
+    "/video/*",
+    "/og.png",
+    "/og.svg",
+    "/favicon.png",
+    "/favicon.svg",
+    "/404.html",
+    "/usage.html",
+    "/api/base.png",
+    "/api/font-bold.png",
+    "/api/font-reg.png"
+  ]
+}
